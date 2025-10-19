@@ -14,6 +14,7 @@ export default [
       '**/build/**',
       '**/.git/**',
       '**/coverage/**',
+      '**/.claude/**',
       '*.config.{js,ts,mjs,mts}',
       'vite.config.mts',
       'vite.host.config.mts',
