@@ -26,6 +26,7 @@ The MCP servers in this demo highlight how each tool can light up widgets by com
 - `pizzaz_server_node/` – MCP server implemented with the official TypeScript SDK.
 - `pizzaz_server_python/` – Python MCP server that returns the Pizzaz widgets.
 - `solar-system_server_python/` – Python MCP server for the 3D solar system widget.
+- `qr_server_node/` – MCP server for generating customizable QR codes.
 - `build-all.mts` – Vite build orchestrator that produces hashed bundles for every widget entrypoint.
 
 ## Prerequisites
@@ -76,6 +77,7 @@ The repository ships several demo MCP servers that highlight different widget bu
 
 - **Pizzaz (Node & Python)** – pizza-inspired collection of tools and components
 - **Solar system (Python)** – 3D solar system viewer
+- **QR Generator (Node)** – customizable QR code generator with 8 design styles
 
 Every tool response includes plain text content, structured JSON, and `_meta.openai/outputTemplate` metadata so the Apps SDK can hydrate the matching widget.
 
@@ -83,6 +85,13 @@ Every tool response includes plain text content, structured JSON, and `_meta.ope
 
 ```bash
 cd pizzaz_server_node
+pnpm start
+```
+
+### QR Generator Node server
+
+```bash
+cd qr_server_node
 pnpm start
 ```
 
@@ -128,7 +137,10 @@ You can add your app to the conversation context by selecting it in the "More" o
 
 ![more-chatgpt](https://github.com/user-attachments/assets/26852b36-7f9e-4f48-a515-aebd87173399)
 
-You can then invoke tools by asking something related. For example, for the Pizzaz app, you can ask "What are the best pizzas in town?".
+You can then invoke tools by asking something related. For example:
+- For the Pizzaz app: "What are the best pizzas in town?"
+- For the QR Generator: "Generate a QR code for https://openai.com"
+- For the Solar System: "Show me the solar system"
 
 
 ## Next steps

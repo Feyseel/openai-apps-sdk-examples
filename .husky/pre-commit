@@ -1,0 +1,10 @@
+# Run lint-staged for changed files
+pnpm exec lint-staged
+
+# Run architecture tests (fast, critical tests)
+echo "🏗️  Running architecture tests..."
+pnpm run test:architecture --run --reporter=basic
+
+# Type check
+echo "🔍 Type checking..."
+pnpm run type-check
